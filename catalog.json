@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "services": [
+    {
+      "id": 0,
+      "name": "Portafolios sharing",
+      "description": "Sharing portafolios",
+      "serviceType": "WRITE",
+      "privacy": "PUBLIC",
+      "priceUsd": 0
+    },
+    {
+      "id": 1,
+      "name": "Portafolios basic reading",
+      "description": "Read portafolios with less than 1 million",
+      "serviceType": "READ",
+      "privacy": "PUBLIC",
+      "priceUsd": 0
+    },
+    {
+      "id": 2,
+      "name": "Portafolios general reading",
+      "description": "Read portafolios with more than 1 million",
+      "serviceType": "READ",
+      "privacy": "PUBLIC",
+      "priceUsd": 500
+    }
+  ],
+  "publicLicenses": [
+    {
+      "cryptweenId": 1,
+      "serviceIds": [0, 1],
+      "numberOfMonths": 24000
+    }
+  ]
+}

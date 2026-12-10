@@ -1,3 +1,6 @@
 {
-  "chainId": 1338
+  "chainId": 1338,
+  "label": "Avalanche (local)",
+  "currency": "AVAX",
+  "rpcUrl": "http://127.0.0.1:8546"
 }
