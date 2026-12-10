@@ -1,0 +1,13 @@
+{
+  "BlockchainManager": "0x548bdDde6cecdA1e3AB822BfaA66938D910CA96C",
+  "LicenseTools": "0x9A68b9E396691e0246E0678a06169b9E843eF8F1",
+  "VerifySignature": "0x579b8642579E3F0154a164DC5b2Ab0689CaDE375",
+  "LicenseToken": "0xe46D8837EC2cC9F98807A07d8cbdC821D8666c9e",
+  "ServiceManager": "0xb6203F4fF6227589d8Fe21d38D2ad1Ab5cdfb5b2",
+  "ManagementCenter": "0xe2065baD2a30902427271977f9bDd7E26e098a4C",
+  "PartnerDiscountCenter": "0xd536d452db6CbF97FE940584A9d42b57572938b2",
+  "PrivateLicenseFactory": "0x56d388E7a069C6068Daf1f540b052F6214a45eD6",
+  "PrivateServiceFactory": "0x1eB9984a2Be1E84c9d461C0084C4d4c1A0A0c4F2",
+  "PrivateUserFactory": "0x2E31939C8030d92B210767694f9FFF24c8896Cb5",
+  "PrivateManagementCenter": "0x8aa6F5D920142cAA957B4f2fA41c76a30003bAe0"
+}
