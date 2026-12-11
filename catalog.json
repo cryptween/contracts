@@ -24,6 +24,15 @@
       "serviceType": "READ",
       "privacy": "PUBLIC",
       "priceUsd": 500
+    },
+    {
+      "id": 3,
+      "name": "Private portafolios reading",
+      "description": "Read the private portafolios of a creator",
+      "serviceType": "READ",
+      "privacy": "PRIVATE",
+      "feePercent": 1000,
+      "minFeeUsd": 1
     }
   ],
   "publicLicenses": [
