@@ -10,14 +10,6 @@
       "priceUsd": 0
     },
     {
-      "id": 1,
-      "name": "Portafolios basic reading",
-      "description": "Read portafolios with less than 1 million",
-      "serviceType": "READ",
-      "privacy": "PUBLIC",
-      "priceUsd": 0
-    },
-    {
       "id": 2,
       "name": "Portafolios general reading",
       "description": "Read portafolios with more than 1 million",
@@ -27,18 +19,18 @@
     },
     {
       "id": 3,
-      "name": "Private portafolios reading",
-      "description": "Read the private portafolios of a creator",
+      "name": "Follow strategies",
+      "description": "Follow private strategies of the creators",
       "serviceType": "READ",
       "privacy": "PRIVATE",
-      "feePercent": 1000,
+      "feePercent": 20,
       "minFeeUsd": 1
     }
   ],
   "publicLicenses": [
     {
       "cryptweenId": 1,
-      "serviceIds": [0, 1],
+      "serviceIds": [0],
       "numberOfMonths": 24000,
       "active": true
     }
