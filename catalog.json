@@ -39,7 +39,8 @@
     {
       "cryptweenId": 1,
       "serviceIds": [0, 1],
-      "numberOfMonths": 24000
+      "numberOfMonths": 24000,
+      "active": true
     }
   ]
 }
