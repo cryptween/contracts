@@ -11,14 +11,22 @@
     },
     {
       "id": 2,
-      "name": "Portafolios general reading",
-      "description": "Read portafolios with more than 1 million",
+      "name": "Follow Users",
+      "description": "Read portafolios of other users",
       "serviceType": "READ",
       "privacy": "PUBLIC",
-      "priceUsd": 500
+      "priceUsd": 10
     },
     {
       "id": 3,
+      "name": "Get Aggregates",
+      "description": "Get cryptween aggregates",
+      "serviceType": "READ",
+      "privacy": "PUBLIC",
+      "priceUsd": 10
+    },	
+    {
+      "id": 4,
       "name": "Follow strategies",
       "description": "Follow private strategies of the creators",
       "serviceType": "READ",
