@@ -3,8 +3,8 @@
   "services": [
     {
       "id": 0,
-      "name": "Portafolios sharing",
-      "description": "Sharing portafolios",
+      "name": "Portfolio Sharing",
+      "description": "Share your portfolio",
       "serviceType": "WRITE",
       "privacy": "PUBLIC",
       "priceUsd": 0
@@ -12,27 +12,34 @@
     {
       "id": 1,
       "name": "Follow Users",
-      "description": "Read portafolios of other users",
+      "description": "Read the portfolios of the users you follow",
       "serviceType": "READ",
       "privacy": "PUBLIC",
       "priceUsd": 10
     },
     {
       "id": 2,
+      "name": "Follow Users Pro",
+      "description": "Read the portfolios of the users you follow, without a limit",
+      "serviceType": "READ",
+      "privacy": "PUBLIC",
+      "priceUsd": 500
+    },
+    {
+      "id": 3,
       "name": "Get Aggregates",
-      "description": "Get cryptween aggregates",
+      "description": "Read the Cryptween aggregates",
       "serviceType": "READ",
       "privacy": "PUBLIC",
       "priceUsd": 10
     },
     {
-      "id": 3,
-      "name": "Follow strategies",
-      "description": "Follow private strategies of the creators",
+      "id": 4,
+      "name": "Get Aggregates Pro",
+      "description": "Read the Cryptween aggregates, without a limit",
       "serviceType": "READ",
-      "privacy": "PRIVATE",
-      "feePercent": 20,
-      "minFeeUsd": 1
+      "privacy": "PUBLIC",
+      "priceUsd": 500
     }
   ],
   "publicLicenses": [
